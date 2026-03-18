@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Iron Core Studio - Palestra Boutique</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero-overlay"></div>
+      <nav class="nav">
+        <div class="logo">Iron <span>Core</span> Studio</div>
+        <button class="icon-btn nav-toggle" type="button" aria-label="Apri menu" data-nav-toggle>
+          <span class="hamburger" aria-hidden="true"></span>
+        </button>
+        <ul class="nav-links">
+          <li><a href="#chi-sono">Chi sono</a></li>
+          <li><a href="#servizi">Servizi</a></li>
+          <li><a href="#programmi-online">Programmi online</a></li>
+          <li><a href="#trasformazioni">Trasformazioni</a></li>
+          <li><a href="#contatti">Contatti</a></li>
+        </ul>
+        <button class="icon-btn cart-btn" type="button" aria-label="Apri carrello" data-open-cart>
+          <span class="cart-icon" aria-hidden="true">🛒</span>
+          <span class="cart-count" data-cart-count>0</span>
+        </button>
+      </nav>
+      <div class="mobile-drawer" data-mobile-drawer aria-hidden="true">
+        <div class="mobile-drawer-inner">
+          <div class="mobile-drawer-top">
+            <div class="logo">Iron <span>Core</span> Studio</div>
+            <button class="icon-btn" type="button" aria-label="Chiudi menu" data-nav-close>✕</button>
+          </div>
+          <div class="mobile-links">
+            <a href="#chi-sono" data-nav-link>Chi sono</a>
+            <a href="#servizi" data-nav-link>Servizi</a>
+            <a href="#programmi-online" data-nav-link>Programmi online</a>
+            <a href="#trasformazioni" data-nav-link>Prima / Dopo</a>
+            <a href="#contatti" data-nav-link>Contatti</a>
+          </div>
+          <div class="mobile-actions">
+            <button class="btn primary full-width" type="button" data-open-booking>
+              Prenota un allenamento
+            </button>
+            <button class="btn ghost full-width" type="button" data-open-cart>
+              Apri carrello
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="hero-inner">
+        <div class="hero-content">
+          <p class="eyebrow">Palestra boutique • Coaching personalizzato</p>
+          <h1>Trasforma il tuo corpo in 90 giorni.</h1>
+          <p class="subtitle">
+            Percorso intensivo di 3 mesi per ridurre il grasso, aumentare la massa
+            magra e cambiare il tuo aspetto fisico con un metodo chiaro e
+            misurabile (prima/dopo).
+          </p>
+          <div class="hero-cta">
+            <button class="btn primary" type="button" data-open-booking>
+              Prenota prova gratuita
+            </button>
+            <a href="#programmi-online" class="btn ghost">Acquista un programma online</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <!-- Sostituisci questo blocco con una tua foto o un video -->
+          <div class="hero-media-overlay"></div>
+          <div class="hero-media-inner" aria-hidden="true"></div>
+        </div>
+      </div>
+      <div class="hero-badge">
+        <span>1:1 Coaching</span>
+        <span>Programmi strutturati</span>
+        <span>Risultati misurabili</span>
+      </div>
+    </header>
+
+    <main>
+      <section id="chi-sono" class="section about">
+        <div class="section-inner two-columns">
+          <div class="text">
+            <h2>Chi sono</h2>
+            <p class="tagline">Piacere, sono Marco, il tuo coach.</p>
+            <p>
+              Sono il fondatore di <strong>Iron Core Studio</strong>, una palestra
+              boutique pensata per chi vuole risultati concreti, senza ambienti
+              affollati e programmi generici.
+            </p>
+            <p>
+              Lavoro con un numero limitato di clienti per garantire un
+              <strong>percorso realmente personalizzato</strong>, che tenga conto
+              del tuo livello attuale, dei tuoi impegni e dei tuoi obiettivi
+              specifici.
+            </p>
+            <p>
+              Negli anni ho seguito profili molto diversi tra loro: da chi parte
+              da zero attività, a chi si allena da tempo ma non riesce a fare il
+              salto di qualità.
+            </p>
+            <h3>Certificazioni e formazione</h3>
+            <ul class="bullet-list">
+              <li>Laurea / Diploma in Scienze Motorie (placeholder)</li>
+              <li>Certificazione Personal Trainer riconosciuta (es. CONI / EPS)</li>
+              <li>Corsi su forza, ipertrofia e dimagrimento (nazionali e internazionali)</li>
+            </ul>
+          </div>
+          <div class="card highlight">
+            <h3>La filosofia di Iron Core Studio</h3>
+            <p>
+              Niente soluzioni lampo o promesse irrealistiche: solo
+              <strong>metodo, costanza e supporto continuo</strong>.
+            </p>
+            <p>
+              Il mio obiettivo è aiutarti a costruire una
+              <strong>forma fisica solida e duratura</strong>, migliorando non
+              solo l’aspetto estetico ma anche energia, postura e benessere
+              quotidiano.
+            </p>
+            <p>
+              Lavoriamo sempre con foto e misurazioni iniziali e di controllo,
+              per vedere nero su bianco il cambiamento: <strong>prima/dopo</strong>.
+            </p>
+            <p>
+              Credo in un approccio <strong>progressivo e sostenibile</strong>:
+              niente workout a caso, ma una programmazione che unisce
+              allenamento di forza, lavoro metabolico e recupero adeguato.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="servizi" class="section services">
+        <div class="section-inner">
+          <h2>Programmi e servizi</h2>
+          <p class="section-intro">
+            Scegli il percorso più adatto ai tuoi obiettivi. Ogni programma viene
+            adattato al tuo livello, al tuo tempo e alla tua storia.
+          </p>
+          <div class="cards-grid">
+            <article class="card service-card">
+              <h3>Personal training 1:1</h3>
+              <p>
+                Sessioni 1:1 cucite su misura per te. Ogni esercizio, volume e
+                intensità sono studiati in base al tuo punto di partenza.
+              </p>
+              <ul>
+                <li>Valutazione iniziale completa</li>
+                <li>Piano di allenamento strutturato</li>
+                <li>Correzione tecnica continua</li>
+              </ul>
+            </article>
+
+            <article class="card service-card">
+              <h3>Allenamenti di gruppo</h3>
+              <p>
+                Piccoli gruppi selezionati (2–4 persone) per allenarti con più
+                energia, dividendo i costi ma mantenendo un alto livello di
+                attenzione.
+              </p>
+              <ul>
+                <li>Programmazione comune con adattamenti individuali</li>
+                <li>Clima motivante ma non competitivo</li>
+                <li>Ideale per amici/colleghi che vogliono allenarsi insieme</li>
+              </ul>
+            </article>
+
+            <article class="card service-card">
+              <h3>Programmi online</h3>
+              <p>
+                Percorsi a distanza con programmazioni strutturate, video e
+                check periodici: l’ideale se non puoi venire fisicamente in studio.
+              </p>
+              <ul>
+                <li>Programmi in PDF + video dimostrativi</li>
+                <li>Check via email / messaggistica</li>
+                <li>Possibilità di upgrade a coaching Premium</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="programmi-online" class="section services">
+        <div class="section-inner">
+          <h2>Programmi online (Shop)</h2>
+          <p class="section-intro">
+            Se non puoi venire in studio, puoi comunque lavorare con me a
+            distanza con programmi strutturati, check settimanali e supporto via
+            chat.
+          </p>
+          <div class="shop-bar">
+            <button class="btn ghost" type="button" data-open-cart>
+              Apri carrello (<span data-cart-count-inline>0</span>)
+            </button>
+          </div>
+          <div class="cards-grid">
+            <article class="card service-card product-card" data-product data-id="starter" data-name="Starter Online" data-price="29">
+              <h3>Starter Online</h3>
+              <p class="price">€ 29</p>
+              <p>
+                Ideale se vuoi iniziare a muoverti con un piano chiaro, ma hai
+                poco tempo.
+              </p>
+              <ul>
+                <li>Piano allenamento 4 settimane</li>
+                <li>Video dimostrativi degli esercizi</li>
+                <li>1 check di revisione al mese</li>
+              </ul>
+              <button class="btn primary full-width" type="button" data-add-to-cart>
+                Aggiungi al carrello
+              </button>
+            </article>
+
+            <article class="card service-card product-card" data-product data-id="12w" data-name="Trasformazione 12 settimane" data-price="149">
+              <h3>Trasformazione 12 settimane</h3>
+              <p class="price">€ 149</p>
+              <p>
+                Il percorso completo online per cambiare davvero il tuo fisico
+                in 3 mesi.
+              </p>
+              <ul>
+                <li>Programma allenamento personalizzato</li>
+                <li>Linee guida nutrizionali</li>
+                <li>Check settimanale con aggiustamenti</li>
+              </ul>
+              <button class="btn primary full-width" type="button" data-add-to-cart>
+                Aggiungi al carrello
+              </button>
+            </article>
+
+            <article class="card service-card product-card" data-product data-id="premium" data-name="Coaching Premium" data-price="249">
+              <h3>Coaching Premium</h3>
+              <p class="price">€ 249</p>
+              <p>
+                Per chi vuole il massimo livello di supporto, come avere Marco
+                sempre in tasca.
+              </p>
+              <ul>
+                <li>Programma aggiornato ogni 2 settimane</li>
+                <li>Supporto chat WhatsApp/Telegram</li>
+                <li>Feedback su video esecuzioni</li>
+              </ul>
+              <button class="btn primary full-width" type="button" data-add-to-cart>
+                Aggiungi al carrello
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="trasformazioni" class="section transformations">
+        <div class="section-inner">
+          <h2>Trasformazioni e risultati</h2>
+          <div class="placeholder-gallery">
+            <figure class="result-card">
+              <img
+                class="result-img"
+                alt="Prima / Dopo 1"
+                src="Prima dopo 1.png"
+                loading="lazy"
+              />
+              <figcaption class="result-caption">Prima / Dopo 1</figcaption>
+            </figure>
+            <figure class="result-card">
+              <img
+                class="result-img"
+                alt="Prima / Dopo 2"
+                src="Prima dopo 2.png"
+                loading="lazy"
+              />
+              <figcaption class="result-caption">Prima / Dopo 2</figcaption>
+            </figure>
+            <figure class="result-card">
+              <img
+                class="result-img"
+                alt="Prima / Dopo 3"
+                src="prima dopo 3.png"
+                loading="lazy"
+              />
+              <figcaption class="result-caption">Prima / Dopo 3</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-inner">
+          <h2>Cosa dicono i clienti</h2>
+          <p class="section-intro">
+            Alcuni esempi di chi è entrato in Iron Core Studio con un obiettivo
+            preciso e, in poche settimane, ha visto cambiare corpo ed energia.
+          </p>
+          <div class="cards-grid testimonials-grid">
+            <article class="card">
+              <p class="small">“In 3 mesi ho perso 9kg senza mai sentirmi a dieta. Gli allenamenti sono tosti ma
+              fattibili anche lavorando tutto il giorno.”</p>
+              <p class="small"><strong>– Laura, 34 anni</strong> • Dimagrimento e tonificazione</p>
+            </article>
+            <article class="card">
+              <p class="small">“Venivo da anni di palestra fai da te. Con Marco ho finalmente un metodo: più forza,
+              spalle e petto più pieni, e niente dolori.”</p>
+              <p class="small"><strong>– Matteo, 29 anni</strong> • Massa muscolare</p>
+            </article>
+            <article class="card">
+              <p class="small">“La cosa che mi è piaciuta di più è che ogni sessione è studiata su di me. Non mi sento
+              mai un numero, ma una persona seguita.”</p>
+              <p class="small"><strong>– Sara, 41 anni</strong> • Ricomposizione corporea</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-inner">
+          <h2>Perché scegliere Iron Core Studio</h2>
+          <p class="section-intro">
+            Non è la solita palestra affollata: è uno spazio pensato per chi
+            vuole risultati chiari in tempi definiti, con un coach che segue
+            davvero ogni dettaglio.
+          </p>
+          <div class="cards-grid">
+            <article class="card service-card">
+              <h3>Massimo 1–3 persone per sessione</h3>
+              <p>
+                Ambiente controllato, nessun caos da sala pesi: tutta l’attenzione
+                è sul tuo gesto, sulla tecnica e sui progressi.
+              </p>
+            </article>
+            <article class="card service-card">
+              <h3>Piano su misura (non copia/incolla)</h3>
+              <p>
+                Programma costruito partendo da livello, orari, infortuni e
+                preferenze, con aggiornamenti in base a come risponde il tuo corpo.
+              </p>
+            </article>
+            <article class="card service-card">
+              <h3>Monitoraggio costante dei risultati</h3>
+              <p>
+                Foto, misurazioni e performance in allenamento: sappiamo sempre se
+                stiamo andando nella direzione giusta e quando alzare l’asticella.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contatti" class="section contact">
+        <div class="section-inner two-columns">
+          <div class="text">
+            <h2>Prenota la tua consulenza</h2>
+            <p class="section-intro">
+              Raccontami i tuoi obiettivi e costruiremo insieme il percorso
+              migliore per te.
+            </p>
+            <div class="inline-cta">
+              <button class="btn primary" type="button" data-open-booking>
+                Seleziona giorno e ora
+              </button>
+              <button class="btn ghost" type="button" data-open-cart>
+                Vedi programmi online
+              </button>
+            </div>
+            <ul class="contact-info">
+              <li><strong>Studio</strong>: Iron Core Studio</li>
+              <li><strong>Coach</strong>: Marco</li>
+              <li><strong>Email</strong>: <a href="mailto:info@ironcorestudio.it">info@ironcorestudio.it</a></li>
+              <li><strong>Telefono</strong>: +39 333 000 0000 (placeholder)</li>
+              <li>
+                <strong>WhatsApp</strong>:
+                <a href="https://wa.me/393330000000?text=Ciao%20Marco%2C%20vorrei%20info%20su%20Iron%20Core%20Studio."
+                  target="_blank" rel="noopener noreferrer"
+                >
+                  Scrivimi su WhatsApp
+                </a>
+              </li>
+              <li>
+                <strong>Instagram</strong>:
+                <a href="https://instagram.com/ironcorestudio" target="_blank" rel="noopener noreferrer">
+                  @ironcorestudio
+                </a>
+              </li>
+            </ul>
+            <p class="small">
+              Sostituisci email, telefono, link WhatsApp e Instagram con i tuoi
+              dati reali. Possiamo anche incorporare direttamente Google Maps
+              con l’indirizzo dello studio.
+            </p>
+          </div>
+          <form class="card contact-form" id="contact-form">
+            <h3>Richiedi informazioni</h3>
+            <div class="form-group">
+              <label for="name">Nome e cognome</label>
+              <input type="text" id="name" name="name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required />
+            </div>
+            <div class="form-group">
+              <label for="goal">Obiettivo principale</label>
+              <select id="goal" name="goal">
+                <option value="">Seleziona...</option>
+                <option value="dimagrimento">Dimagrimento</option>
+                <option value="massa">Aumento massa muscolare</option>
+                <option value="ricomposizione">Ricomposizione corporea</option>
+                <option value="performance">Performance / forza</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Messaggio</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                placeholder="Raccontami brevemente la tua situazione e cosa vorresti ottenere."
+              ></textarea>
+            </div>
+            <button type="submit" class="btn primary full-width">
+              Invia richiesta
+            </button>
+            <p class="form-note">
+              Il form è dimostrativo. Possiamo collegarlo alla tua email o a
+              WhatsApp in un secondo momento.
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="section-inner footer-inner">
+        <p>© <span id="year"></span> Iron Core Studio • Tutti i diritti riservati.</p>
+        <p class="small">
+          Inserisci qui link a social, privacy policy e termini di utilizzo.
+        </p>
+      </div>
+    </footer>
+
+    <div class="modal" data-modal="booking" aria-hidden="true">
+      <div class="modal-backdrop" data-close-modal></div>
+      <div class="modal-panel" role="dialog" aria-label="Prenota un allenamento">
+        <div class="modal-top">
+          <h3>Prenotazione allenamento</h3>
+          <button class="icon-btn" type="button" aria-label="Chiudi" data-close-modal>✕</button>
+        </div>
+        <p class="small">
+          Compila i dettagli e invia la richiesta. (Senza backend: preparo un
+          messaggio da inviare via email/WhatsApp.)
+        </p>
+        <form id="booking-form" class="modal-form">
+          <div class="form-group">
+            <label for="b-name">Nome</label>
+            <input id="b-name" name="name" type="text" autocomplete="name" required />
+          </div>
+          <div class="form-group">
+            <label for="b-phone">Telefono (WhatsApp)</label>
+            <input id="b-phone" name="phone" type="tel" autocomplete="tel" required />
+          </div>
+          <div class="form-group">
+            <label for="b-type">Tipo allenamento</label>
+            <select id="b-type" name="type" required>
+              <option value="">Seleziona...</option>
+              <option value="Valutazione iniziale">Valutazione iniziale</option>
+              <option value="Personal training 1:1">Personal training 1:1</option>
+              <option value="Small group">Small group</option>
+              <option value="Online check">Online check</option>
+            </select>
+          </div>
+          <div class="two-inline">
+            <div class="form-group">
+              <label for="b-date">Data</label>
+              <input id="b-date" name="date" type="date" required />
+            </div>
+            <div class="form-group">
+              <label for="b-time">Ora</label>
+              <input id="b-time" name="time" type="time" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="b-note">Note (facoltativo)</label>
+            <textarea id="b-note" name="note" rows="3" placeholder="Obiettivo, esperienza, eventuali infortuni..."></textarea>
+          </div>
+          <div class="modal-actions">
+            <button class="btn primary full-width" type="submit">Invia richiesta</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <div class="modal" data-modal="cart" aria-hidden="true">
+      <div class="modal-backdrop" data-close-modal></div>
+      <div class="modal-panel" role="dialog" aria-label="Carrello">
+        <div class="modal-top">
+          <h3>Carrello</h3>
+          <button class="icon-btn" type="button" aria-label="Chiudi" data-close-modal>✕</button>
+        </div>
+        <div class="cart-body">
+          <div class="cart-items" data-cart-items></div>
+          <div class="cart-summary">
+            <div class="cart-total">
+              <span>Totale</span>
+              <strong data-cart-total>€ 0</strong>
+            </div>
+            <form id="checkout-form" class="modal-form">
+              <div class="form-group">
+                <label for="c-name">Nome</label>
+                <input id="c-name" name="name" type="text" autocomplete="name" required />
+              </div>
+              <div class="form-group">
+                <label for="c-email">Email</label>
+                <input id="c-email" name="email" type="email" autocomplete="email" required />
+              </div>
+              <button class="btn primary full-width" type="submit">Procedi all’ordine</button>
+              <p class="form-note">
+                Checkout demo: genero un’email/WhatsApp con riepilogo ordine. Per
+                pagamento reale colleghiamo Stripe/PayPal.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
